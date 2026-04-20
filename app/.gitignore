@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+url_short_env/
+*.egg-info/
+# Environment variables - NEVER commit this!
+.env
+
+# Docker
+postgres_data/
+
+# Mac
+.DS_Store
